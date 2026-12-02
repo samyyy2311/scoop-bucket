@@ -11,4 +11,4 @@ scoop bucket add caffeinelabs https://github.com/samyyy2311/scoop-bucket
 scoop install cassettecat
 ```
 
-Update with `scoop update cassettecat`. New releases appear here within a few hours of being published.
+Update with `scoop update cassettecat`. New releases appear here within a day of being published.
